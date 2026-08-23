@@ -7,7 +7,7 @@ class AODemo
 		// dataType variableName = value;
 		
 		System.out.println("------ Integers ------");
-		int x = 8, y = 3;
+		int = 8, y = 3;
 		
 		System.out.println("X ni Kimmat: " + x);
 		System.out.println("Y ni Kimmat: " + y);

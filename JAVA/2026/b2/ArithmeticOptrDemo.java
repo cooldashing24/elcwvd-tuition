@@ -28,6 +28,8 @@ class ArithmeticOptrDemo
 		System.out.println("Value of A: " + a);
 		System.out.println("Value of B: " + b);
 		
+		System.out.println("Concatenate: " + a + b);
+		
 		double add = a + b;
 		System.out.println("Addition: " + add);
 		

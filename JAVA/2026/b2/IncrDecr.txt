@@ -1,0 +1,18 @@
+Increment Operator - part of assignment optr as well
+	x++: Post Increment (variable ++)  (Postpaid)
+		1. Return variable's current value
+		2. Perform Operation (increment by 1)
+	
+	++x: Pre Increment (++ variable )  (Prepaid)
+		1. Perform Operation (increment by 1)
+		2. Return variable's new value
+
+
+Decrement Operator - part of assignment optr as well
+	x--: Post Decrement (variable --)  (Postpaid)
+		1. Return variable's current value
+		2. Perform Operation (decrement by 1)
+	
+	--x: Pre Decrement  (-- variable )  (Prepaid)
+		1. Perform Operation (decrement by 1)
+		2. Return variable's new value

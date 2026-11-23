@@ -1,3 +1,19 @@
+fM = 500
+print(fM)
+fM + 100
+#fM = fM + 100
+fM += 150
+print('After adding 150:', fM)
+
+fM -= 450  # fM = fM - 450	=> Optr Equal
+print('After giving 450:', fM)
+
+
+x = '🤕'
+print(x)
+x += '😭'
+print('x', x)
+
 x = '🤕'
 y = '😭'
 temp = ''
